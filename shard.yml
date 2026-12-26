@@ -1,0 +1,10 @@
+name: ara4539
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cooperative Games Curator — cooperative games curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4539, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4539:
+    main: src/main.cr
